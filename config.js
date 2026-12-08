@@ -1,6 +1,6 @@
 // Add your Supabase project details here.
 // Use the project's Publishable/anon key only. Never put a service_role or secret key in browser code.
 window.HEALING_CONFIG = {
-  SUPABASE_URL: "YOUR_SUPABASE_PROJECT_URL",
-  SUPABASE_ANON_KEY: "YOUR_SUPABASE_PUBLISHABLE_OR_ANON_KEY"
+  SUPABASE_URL: "https://jjbixaugomcaeusousyt.supabase.co",
+  SUPABASE_ANON_KEY: "sb_publishable_LVZr42R8gChlRzK5XOPJFA_K8DGdvLm"
 };
